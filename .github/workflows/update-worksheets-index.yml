@@ -1,0 +1,43 @@
+name: Update Worksheets Index
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "worksheets/**"
+      - "!worksheets/index.json"
+      - "scripts/build_worksheets_index.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-index:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Generate worksheets/index.json
+        run: python3 scripts/build_worksheets_index.py
+
+      - name: Commit updated index.json if changed
+        run: |
+          if git diff --quiet -- worksheets/index.json && [ -z "$(git ls-files --others --exclude-standard worksheets/index.json)" ]; then
+            echo "worksheets/index.json unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add worksheets/index.json
+          git commit -m "chore(worksheets): update index.json"
+          git push

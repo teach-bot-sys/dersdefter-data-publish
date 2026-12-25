@@ -1,6 +1,21 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T08:30:13Z",
+  "updatedAt": "2026-12-25T10:04:41Z",
   "baseUrl": "https://teach-bot-sys.github.io/dersdefter-data-publish/",
-  "items": []
+  "items": [
+    {
+      "id": "57d348cd40ad",
+      "title": "10 Sinif Ingilizce",
+      "grade": "10. Sınıf",
+      "subject": "İngilizce",
+      "program": "Maarif",
+      "description": "",
+      "format": "PDF",
+      "path": "worksheets/10-sinif/ingilizce/10-sinif-ingilizce.pdf",
+      "url": "https://teach-bot-sys.github.io/dersdefter-data-publish/worksheets/10-sinif/ingilizce/10-sinif-ingilizce.pdf",
+      "sizeBytes": 459372,
+      "updatedAt": "2026-12-25T10:04:41Z",
+      "sha256": "cd15b30bf9e6cb6c306f6e14ff21b26dbecde0a462e0a02193b469cee6d90126"
+    }
+  ]
 }

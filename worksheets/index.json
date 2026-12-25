@@ -1,8 +1,36 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T11:01:15Z",
+  "updatedAt": "2026-12-25T12:44:04Z",
   "baseUrl": "https://teach-bot-sys.github.io/dersdefter-data-publish/",
   "items": [
+    {
+      "id": "46eb2337a9d1",
+      "title": "9 Sinif Cografya",
+      "grade": "9. Sınıf",
+      "subject": "Coğrafya",
+      "program": "Maarif",
+      "description": "",
+      "format": "PDF",
+      "path": "worksheets/9-sinif/cografya/9-sinif-cografya.pdf",
+      "url": "https://teach-bot-sys.github.io/dersdefter-data-publish/worksheets/9-sinif/cografya/9-sinif-cografya.pdf",
+      "sizeBytes": 436863,
+      "updatedAt": "2026-12-25T12:44:04Z",
+      "sha256": "44d9307032f0df6dec4089c5d32078f50239d40b54bfa54ad2eb30ce76d24eaf"
+    },
+    {
+      "id": "041af0d3d462",
+      "title": "9 Sinif Biyoloji",
+      "grade": "9. Sınıf",
+      "subject": "Biyoloji",
+      "program": "Maarif",
+      "description": "",
+      "format": "PDF",
+      "path": "worksheets/9-sinif/biyoloji/9-sinif-biyoloji.pdf",
+      "url": "https://teach-bot-sys.github.io/dersdefter-data-publish/worksheets/9-sinif/biyoloji/9-sinif-biyoloji.pdf",
+      "sizeBytes": 440378,
+      "updatedAt": "2026-12-25T12:43:49Z",
+      "sha256": "a2ef14dbfb93846bf3b9883d2b7c4d4c694ea752d997ff56df170201b92490ee"
+    },
     {
       "id": "dd21ea17d6f6",
       "title": "10 Sinif Matematik",

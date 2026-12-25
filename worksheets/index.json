@@ -1,8 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T12:44:39Z",
+  "updatedAt": "2026-12-25T12:45:04Z",
   "baseUrl": "https://teach-bot-sys.github.io/dersdefter-data-publish/",
   "items": [
+    {
+      "id": "528e0db6d045",
+      "title": "9 Sinif Fizik",
+      "grade": "9. Sınıf",
+      "subject": "Fizik",
+      "program": "Maarif",
+      "description": "",
+      "format": "PDF",
+      "path": "worksheets/9-sinif/fizik/9-sinif-fizik.pdf",
+      "url": "https://teach-bot-sys.github.io/dersdefter-data-publish/worksheets/9-sinif/fizik/9-sinif-fizik.pdf",
+      "sizeBytes": 431534,
+      "updatedAt": "2026-12-25T12:45:04Z",
+      "sha256": "d2dacbc0aa75f672594b2f165b187baae8616e6b732b09ea886ecbeec5f5c46c"
+    },
     {
       "id": "5f8b20fe571f",
       "title": "9 Sinif Din Kulturu",

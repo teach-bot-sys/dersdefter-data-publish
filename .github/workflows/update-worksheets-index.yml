@@ -13,6 +13,12 @@ on:
 permissions:
   contents: write
 
+# Dosyalar art arda yüklenince her commit ayrı bir çalışma başlatıyor; eski
+# çalışmaları iptal edip yalnızca en yenisinin dizini yazmasını sağlar.
+concurrency:
+  group: update-worksheets-index
+  cancel-in-progress: true
+
 jobs:
   build-index:
     runs-on: ubuntu-latest
@@ -32,12 +38,25 @@ jobs:
 
       - name: Commit updated index.json if changed
         run: |
-          if git diff --quiet -- worksheets/index.json && [ -z "$(git ls-files --others --exclude-standard worksheets/index.json)" ]; then
-            echo "worksheets/index.json unchanged."
-            exit 0
-          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add worksheets/index.json
-          git commit -m "chore(worksheets): update index.json"
-          git push
+          # Push reddedilirse (bu arada yeni bir dosya yüklendiyse) main'i yeniden
+          # alıp dizini baştan üretir ve tekrar dener.
+          for attempt in 1 2 3 4 5; do
+            if git diff --quiet -- worksheets/index.json && [ -z "$(git ls-files --others --exclude-standard worksheets/index.json)" ]; then
+              echo "worksheets/index.json unchanged."
+              exit 0
+            fi
+            git add worksheets/index.json
+            git commit -m "chore(worksheets): update index.json"
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Push rejected (attempt $attempt), rebuilding on latest main..."
+            sleep $((attempt * 5))
+            git fetch origin main
+            git reset --hard origin/main
+            python3 scripts/build_worksheets_index.py
+          done
+          echo "Could not push index.json after 5 attempts."
+          exit 1

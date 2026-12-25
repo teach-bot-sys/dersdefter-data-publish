@@ -1,8 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T12:44:04Z",
+  "updatedAt": "2026-12-25T12:44:39Z",
   "baseUrl": "https://teach-bot-sys.github.io/dersdefter-data-publish/",
   "items": [
+    {
+      "id": "5f8b20fe571f",
+      "title": "9 Sinif Din Kulturu",
+      "grade": "9. Sınıf",
+      "subject": "Din Kültürü ve Ahlak Bilgisi",
+      "program": "Maarif",
+      "description": "",
+      "format": "PDF",
+      "path": "worksheets/9-sinif/din-kulturu/9-sinif-din-kulturu.pdf",
+      "url": "https://teach-bot-sys.github.io/dersdefter-data-publish/worksheets/9-sinif/din-kulturu/9-sinif-din-kulturu.pdf",
+      "sizeBytes": 417674,
+      "updatedAt": "2026-12-25T12:44:39Z",
+      "sha256": "1c9994da0d3774bcc7a29c8762cfaa9d4ddc9621632963dbfdd791bfe682f5dc"
+    },
     {
       "id": "46eb2337a9d1",
       "title": "9 Sinif Cografya",

@@ -1,50 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T23:33:55Z",
+  "updatedAt": "2026-12-29T23:34:13Z",
   "baseUrl": "https://teach-bot-sys.github.io/dersdefter-data-publish/",
   "items": [
-    {
-      "id": "da05d2a57e15",
-      "title": "Fizik 11 · Sınav Çalışma Paketi",
-      "grade": "11. Sınıf",
-      "subject": "Fizik",
-      "program": "Maarif",
-      "description": "1. dönem 2. ortak yazılıya hazırlık: konu ve senaryo dağılımı, konu notları, sık yapılan hatalar, etkinlikler, deneme yazılı ve cevap anahtarı.",
-      "format": "PDF",
-      "path": "worksheets/11-sinif/fizik/11-sinif-fizik.pdf",
-      "url": "https://teach-bot-sys.github.io/dersdefter-data-publish/worksheets/11-sinif/fizik/11-sinif-fizik.pdf",
-      "sizeBytes": 635758,
-      "updatedAt": "2026-12-29T23:33:55Z",
-      "sha256": "6d1a5474d5f86860b4402ccc329affee63c6ff0531347ec215edb7a07bf8412e"
-    },
-    {
-      "id": "fb661c606601",
-      "title": "Matematik 11 · Sınav Çalışma Paketi",
-      "grade": "11. Sınıf",
-      "subject": "Matematik",
-      "program": "Maarif",
-      "description": "1. dönem 2. ortak yazılıya hazırlık: konu ve senaryo dağılımı, konu notları, sık yapılan hatalar, etkinlikler, deneme yazılı ve cevap anahtarı.",
-      "format": "PDF",
-      "path": "worksheets/11-sinif/matematik/11-sinif-matematik.pdf",
-      "url": "https://teach-bot-sys.github.io/dersdefter-data-publish/worksheets/11-sinif/matematik/11-sinif-matematik.pdf",
-      "sizeBytes": 635260,
-      "updatedAt": "2026-12-29T23:33:55Z",
-      "sha256": "4bff7d9131a07b790dbc9916c11a319c564bc5def22aa93da779e3ad195f1405"
-    },
-    {
-      "id": "769e8584f082",
-      "title": "Türk Dili ve Edebiyatı 11 · Sınav Çalışma Paketi",
-      "grade": "11. Sınıf",
-      "subject": "Türk Dili ve Edebiyatı",
-      "program": "Maarif",
-      "description": "1. dönem 2. ortak yazılıya hazırlık: konu ve senaryo dağılımı, konu notları, sık yapılan hatalar, etkinlikler, deneme yazılı ve cevap anahtarı.",
-      "format": "PDF",
-      "path": "worksheets/11-sinif/turk-dili-ve-edebiyati/11-sinif-turk-dili-ve-edebiyati.pdf",
-      "url": "https://teach-bot-sys.github.io/dersdefter-data-publish/worksheets/11-sinif/turk-dili-ve-edebiyati/11-sinif-turk-dili-ve-edebiyati.pdf",
-      "sizeBytes": 605667,
-      "updatedAt": "2026-12-29T23:33:55Z",
-      "sha256": "0868c1e1572b6476f8506db026c47985aaa44a4b36ce1f1b58d10834589ac6c5"
-    },
     {
       "id": "58b7482d8950",
       "title": "Biyoloji 11 · Sınav Çalışma Paketi",
@@ -56,7 +14,7 @@
       "path": "worksheets/11-sinif/biyoloji/11-sinif-biyoloji.pdf",
       "url": "https://teach-bot-sys.github.io/dersdefter-data-publish/worksheets/11-sinif/biyoloji/11-sinif-biyoloji.pdf",
       "sizeBytes": 630164,
-      "updatedAt": "2026-12-29T23:33:54Z",
+      "updatedAt": "2026-12-29T23:34:13Z",
       "sha256": "32fca6906cec18a355e92c06d05ae72138bb69313f9eb5c415010cebfb033f10"
     },
     {
@@ -70,7 +28,7 @@
       "path": "worksheets/11-sinif/cografya/11-sinif-cografya.pdf",
       "url": "https://teach-bot-sys.github.io/dersdefter-data-publish/worksheets/11-sinif/cografya/11-sinif-cografya.pdf",
       "sizeBytes": 607240,
-      "updatedAt": "2026-12-29T23:33:54Z",
+      "updatedAt": "2026-12-29T23:34:13Z",
       "sha256": "221a9218d2f22955ecb075f4ecce7dbb584220cd40a84a43c72673f0265bb6c5"
     },
     {
@@ -84,7 +42,7 @@
       "path": "worksheets/11-sinif/din-kulturu/11-sinif-din-kulturu.pdf",
       "url": "https://teach-bot-sys.github.io/dersdefter-data-publish/worksheets/11-sinif/din-kulturu/11-sinif-din-kulturu.pdf",
       "sizeBytes": 636278,
-      "updatedAt": "2026-12-29T23:33:54Z",
+      "updatedAt": "2026-12-29T23:34:13Z",
       "sha256": "6efe57d73d9a12babf9b1b3841b71fe990383757415a9362950eee247f1f04ea"
     },
     {
@@ -98,8 +56,22 @@
       "path": "worksheets/11-sinif/felsefe/11-sinif-felsefe.pdf",
       "url": "https://teach-bot-sys.github.io/dersdefter-data-publish/worksheets/11-sinif/felsefe/11-sinif-felsefe.pdf",
       "sizeBytes": 616838,
-      "updatedAt": "2026-12-29T23:33:54Z",
+      "updatedAt": "2026-12-29T23:34:13Z",
       "sha256": "a26a8e857a20d5aaa2f77bc93049953a06477d506ec784b7e28d11b0d330f2d6"
+    },
+    {
+      "id": "da05d2a57e15",
+      "title": "Fizik 11 · Sınav Çalışma Paketi",
+      "grade": "11. Sınıf",
+      "subject": "Fizik",
+      "program": "Maarif",
+      "description": "1. dönem 2. ortak yazılıya hazırlık: konu ve senaryo dağılımı, konu notları, sık yapılan hatalar, etkinlikler, deneme yazılı ve cevap anahtarı.",
+      "format": "PDF",
+      "path": "worksheets/11-sinif/fizik/11-sinif-fizik.pdf",
+      "url": "https://teach-bot-sys.github.io/dersdefter-data-publish/worksheets/11-sinif/fizik/11-sinif-fizik.pdf",
+      "sizeBytes": 635758,
+      "updatedAt": "2026-12-29T23:34:13Z",
+      "sha256": "6d1a5474d5f86860b4402ccc329affee63c6ff0531347ec215edb7a07bf8412e"
     },
     {
       "id": "339e412e77ec",
@@ -112,8 +84,22 @@
       "path": "worksheets/11-sinif/kimya/11-sinif-kimya.pdf",
       "url": "https://teach-bot-sys.github.io/dersdefter-data-publish/worksheets/11-sinif/kimya/11-sinif-kimya.pdf",
       "sizeBytes": 652165,
-      "updatedAt": "2026-12-29T23:33:54Z",
+      "updatedAt": "2026-12-29T23:34:13Z",
       "sha256": "fe51bb26eefe74a250c1d639f2b0dfc9c056a6632b6a09e7ecddade4e2d60e52"
+    },
+    {
+      "id": "fb661c606601",
+      "title": "Matematik 11 · Sınav Çalışma Paketi",
+      "grade": "11. Sınıf",
+      "subject": "Matematik",
+      "program": "Maarif",
+      "description": "1. dönem 2. ortak yazılıya hazırlık: konu ve senaryo dağılımı, konu notları, sık yapılan hatalar, etkinlikler, deneme yazılı ve cevap anahtarı.",
+      "format": "PDF",
+      "path": "worksheets/11-sinif/matematik/11-sinif-matematik.pdf",
+      "url": "https://teach-bot-sys.github.io/dersdefter-data-publish/worksheets/11-sinif/matematik/11-sinif-matematik.pdf",
+      "sizeBytes": 635260,
+      "updatedAt": "2026-12-29T23:34:13Z",
+      "sha256": "4bff7d9131a07b790dbc9916c11a319c564bc5def22aa93da779e3ad195f1405"
     },
     {
       "id": "ecad0b45f5a0",
@@ -126,8 +112,22 @@
       "path": "worksheets/11-sinif/tarih/11-sinif-tarih.pdf",
       "url": "https://teach-bot-sys.github.io/dersdefter-data-publish/worksheets/11-sinif/tarih/11-sinif-tarih.pdf",
       "sizeBytes": 594046,
-      "updatedAt": "2026-12-29T23:33:54Z",
+      "updatedAt": "2026-12-29T23:34:13Z",
       "sha256": "948687907b8fb8f6a14b224107cf37986f866b92ee23a2ef97bd269b03305183"
+    },
+    {
+      "id": "769e8584f082",
+      "title": "Türk Dili ve Edebiyatı 11 · Sınav Çalışma Paketi",
+      "grade": "11. Sınıf",
+      "subject": "Türk Dili ve Edebiyatı",
+      "program": "Maarif",
+      "description": "1. dönem 2. ortak yazılıya hazırlık: konu ve senaryo dağılımı, konu notları, sık yapılan hatalar, etkinlikler, deneme yazılı ve cevap anahtarı.",
+      "format": "PDF",
+      "path": "worksheets/11-sinif/turk-dili-ve-edebiyati/11-sinif-turk-dili-ve-edebiyati.pdf",
+      "url": "https://teach-bot-sys.github.io/dersdefter-data-publish/worksheets/11-sinif/turk-dili-ve-edebiyati/11-sinif-turk-dili-ve-edebiyati.pdf",
+      "sizeBytes": 605667,
+      "updatedAt": "2026-12-29T23:34:13Z",
+      "sha256": "0868c1e1572b6476f8506db026c47985aaa44a4b36ce1f1b58d10834589ac6c5"
     },
     {
       "id": "53c0023a9dd5",
@@ -140,7 +140,7 @@
       "path": "worksheets/5-sinif/din-kulturu/5-sinif-din-kulturu.pdf",
       "url": "https://teach-bot-sys.github.io/dersdefter-data-publish/worksheets/5-sinif/din-kulturu/5-sinif-din-kulturu.pdf",
       "sizeBytes": 612663,
-      "updatedAt": "2026-12-29T23:33:54Z",
+      "updatedAt": "2026-12-29T23:34:13Z",
       "sha256": "1ec5a7efc3e46d310629ad2a67cb56da84c0ffe69fbe6b8fc0c9ca5ce9cc904a"
     },
     {
@@ -154,7 +154,7 @@
       "path": "worksheets/5-sinif/fen-bilimleri/5-sinif-fen-bilimleri.pdf",
       "url": "https://teach-bot-sys.github.io/dersdefter-data-publish/worksheets/5-sinif/fen-bilimleri/5-sinif-fen-bilimleri.pdf",
       "sizeBytes": 634620,
-      "updatedAt": "2026-12-29T23:33:54Z",
+      "updatedAt": "2026-12-29T23:34:13Z",
       "sha256": "2454093c1f51108c1112f57f111f8c8fffb3d536d2c18d65e01859f605670c15"
     },
     {
@@ -168,7 +168,7 @@
       "path": "worksheets/5-sinif/matematik/5-sinif-matematik.pdf",
       "url": "https://teach-bot-sys.github.io/dersdefter-data-publish/worksheets/5-sinif/matematik/5-sinif-matematik.pdf",
       "sizeBytes": 599395,
-      "updatedAt": "2026-12-29T23:33:54Z",
+      "updatedAt": "2026-12-29T23:34:13Z",
       "sha256": "e52cf0a3f9650dd82a17a407202c5f80a1fd47d2d477f70e511472b0d9183579"
     },
     {
@@ -182,7 +182,7 @@
       "path": "worksheets/5-sinif/sosyal-bilgiler/5-sinif-sosyal-bilgiler.pdf",
       "url": "https://teach-bot-sys.github.io/dersdefter-data-publish/worksheets/5-sinif/sosyal-bilgiler/5-sinif-sosyal-bilgiler.pdf",
       "sizeBytes": 641407,
-      "updatedAt": "2026-12-29T23:33:54Z",
+      "updatedAt": "2026-12-29T23:34:13Z",
       "sha256": "d71fb902be613b91af437e008022ab88314a7b710522d5b5d865d60b2fe4913c"
     },
     {
@@ -196,7 +196,7 @@
       "path": "worksheets/5-sinif/turkce/5-sinif-turkce.pdf",
       "url": "https://teach-bot-sys.github.io/dersdefter-data-publish/worksheets/5-sinif/turkce/5-sinif-turkce.pdf",
       "sizeBytes": 691279,
-      "updatedAt": "2026-12-29T23:33:54Z",
+      "updatedAt": "2026-12-29T23:34:13Z",
       "sha256": "967b60148218052467ca3be7f43f9f9e91c95b9b4423678f13bc830681cb19fd"
     },
     {
@@ -210,7 +210,7 @@
       "path": "worksheets/5-sinif/ingilizce/5-sinif-ingilizce.pdf",
       "url": "https://teach-bot-sys.github.io/dersdefter-data-publish/worksheets/5-sinif/ingilizce/5-sinif-ingilizce.pdf",
       "sizeBytes": 708642,
-      "updatedAt": "2026-12-29T23:33:54Z",
+      "updatedAt": "2026-12-29T23:34:13Z",
       "sha256": "067f1a12c2f2eabd7deac261dfa90d1ae9b31dcbcf6b203e6a9d0601699bc336"
     },
     {
